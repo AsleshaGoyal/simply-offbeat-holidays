@@ -1,0 +1,455 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Destinations | Simply Offbeat Holidays</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION BAR
+    ========================== -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="brand">
+                Simply Offbeat
+                <span>HOLIDAYS</span>
+            </a>
+
+            <button id="menu-toggle"
+                    class="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="destinations.html" class="active">
+                        Destinations
+                    </a>
+                </li>
+
+                <li>
+                    <a href="experiences.html">Experiences</a>
+                </li>
+
+                <li>
+                    <a href="packages.html">Tour Packages</a>
+                </li>
+
+                <li>
+                    <a href="travel-tools.html">Travel Tools</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About Us</a>
+                </li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <button id="theme-toggle"
+                        class="theme-toggle"
+                        aria-label="Switch to dark mode">
+                    ☾
+                </button>
+
+                <a href="planner.html" class="btn btn-primary">
+                    Plan Your Trip
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             DESTINATIONS HERO
+        ========================== -->
+
+        <section class="page-hero destinations-hero">
+
+            <div class="page-hero-content">
+
+                <p class="eyebrow">
+                    EXPLORE WITHOUT LIMITS
+                </p>
+
+                <h1>
+                    The world,<br>
+                    <em>beyond the obvious.</em>
+                </h1>
+
+                <p>
+                    From remote Himalayan villages to the
+                    wilderness of Africa, discover destinations
+                    that make travelling feel extraordinary.
+                </p>
+
+                <a href="#destination-explorer"
+                   class="btn btn-light">
+                    Start Exploring ↓
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             DESTINATION EXPLORER
+        ========================== -->
+
+        <section class="section container"
+                 id="destination-explorer">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    FIND YOUR NEXT ADVENTURE
+                </p>
+
+                <h2>Explore your possibilities.</h2>
+
+                <p>
+                    Search by destination, region or the
+                    kind of experience you're looking for.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH AND FILTERS -->
+
+            <div class="filter-panel">
+
+                <div class="filter-field search-field">
+
+                    <label for="destination-search">
+                        Search destinations
+                    </label>
+
+                    <input type="search"
+                           id="destination-search"
+                           placeholder="Try Iceland, Japan or Peru...">
+
+                </div>
+
+
+                <div class="filter-field">
+
+                    <label for="destination-region">
+                        Select region
+                    </label>
+
+                    <select id="destination-region">
+
+                        <option value="All">All Regions</option>
+
+                        <option value="India">India</option>
+
+                        <option value="Asia">Asia</option>
+
+                        <option value="Europe">Europe</option>
+
+                        <option value="Africa">Africa</option>
+
+                        <option value="North America">
+                            North America
+                        </option>
+
+                        <option value="South America">
+                            South America
+                        </option>
+
+                        <option value="Oceania">Oceania</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-field">
+
+                    <label for="destination-experience">
+                        Travel experience
+                    </label>
+
+                    <select id="destination-experience">
+
+                        <option value="All">All Experiences</option>
+
+                        <option value="Nature">Nature</option>
+
+                        <option value="Adventure">Adventure</option>
+
+                        <option value="Wildlife">Wildlife</option>
+
+                        <option value="Culture">Culture</option>
+
+                        <option value="Beaches">Beaches</option>
+
+                        <option value="Luxury">Luxury</option>
+
+                        <option value="Winter">Winter</option>
+
+                        <option value="Road Trips">Road Trips</option>
+
+                    </select>
+
+                </div>
+
+
+                <button id="reset-filters"
+                        class="btn btn-primary">
+                    Reset Filters
+                </button>
+
+            </div>
+
+
+            <!-- DESTINATION COUNT -->
+
+            <div class="results-heading">
+
+                <p id="destination-count" aria-live="polite">
+                    Exploring destinations...
+                </p>
+
+                <p class="results-note">
+                    Find a place that feels like you.
+                </p>
+
+            </div>
+
+
+            <!-- DYNAMIC DESTINATION CARDS -->
+
+            <!-- JavaScript will insert all destination cards here. -->
+
+            <div class="destination-grid"
+                 id="all-destinations">
+
+            </div>
+
+
+            <!-- NO RESULTS MESSAGE -->
+
+            <div id="no-destinations" class="no-results" hidden>
+
+                <h3>No destinations found.</h3>
+
+                <p>
+                    Try a different search or change your filters.
+                </p>
+
+                <p>
+                    You can also request a customised trip
+                    to a destination of your choice.
+                </p>
+
+                <a href="planner.html" class="btn btn-primary">
+                    Customise Your Trip →
+                </a>
+
+            </div>
+
+
+            <p class="destination-disclaimer">
+
+                Destinations shown are intended for travel
+                inspiration. Itinerary availability, pricing
+                and travel arrangements are subject to
+                confirmation by the travel agency.
+
+            </p>
+
+        </section>
+
+
+        <!-- =========================
+             CUSTOMISED TRAVEL SECTION
+        ========================== -->
+
+        <section class="section about-section">
+
+            <div class="container about-layout">
+
+                <img src="images/custom-travel.jpg"
+                     alt="Travellers planning their next adventure"
+                     loading="lazy">
+
+                <div class="about-content">
+
+                    <p class="eyebrow">
+                        NO TWO JOURNEYS ARE THE SAME
+                    </p>
+
+                    <h2>
+                        Somewhere else<br>
+                        on your mind?
+                    </h2>
+
+                    <p>
+                        Your dream destination doesn't have to
+                        be on our list.
+                    </p>
+
+                    <p>
+                        Whether you're imagining a road trip
+                        across Europe, a peaceful island escape
+                        or an adventure somewhere completely
+                        unexpected, start by telling us what
+                        you have in mind.
+                    </p>
+
+                    <p>
+                        Choose your destination, travel dates,
+                        budget and preferred experiences to
+                        create a personalised travel enquiry.
+                    </p>
+
+                    <a href="planner.html" class="btn btn-primary">
+                        Build Your Own Journey →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             TRAVEL DISCOVERY CTA
+        ========================== -->
+
+        <section class="cta-section">
+
+            <p class="eyebrow">
+                NOT SURE WHERE TO GO?
+            </p>
+
+            <h2>Let curiosity decide.</h2>
+
+            <p>
+                Discover a destination you may never
+                have considered before.
+            </p>
+
+            <a href="index.html#surprise"
+               class="btn btn-light">
+                Surprise Me ✦
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+
+                <h3>Simply Offbeat Holidays</h3>
+
+                <p>
+                    For the curious, the adventurous and
+                    those who take the road less travelled.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4>Explore</h4>
+
+                <a href="destinations.html">Destinations</a>
+
+                <a href="experiences.html">Experiences</a>
+
+                <a href="packages.html">Tour Packages</a>
+
+                <a href="travel-tools.html">Travel Tools</a>
+
+                <a href="planner.html">Plan Your Trip</a>
+
+            </div>
+
+            <div>
+
+                <h4>Connect</h4>
+
+                <a href="https://www.simplyoffbeat.com/"
+                   target="_blank"
+                   rel="noopener">
+                    Official Website
+                </a>
+
+                <a href="https://www.instagram.com/travelsimplyoffbeat/"
+                   target="_blank"
+                   rel="noopener">
+                    Instagram
+                </a>
+
+                <a href="https://in.linkedin.com/company/simply-offbeat"
+                   target="_blank"
+                   rel="noopener">
+                    LinkedIn
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                Unofficial academic website redesign |
+                IIM Bangalore DBE Website Development Project 2026
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Connecting JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

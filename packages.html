@@ -1,0 +1,715 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Tour Packages | Simply Offbeat Holidays</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION BAR
+    ========================== -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="brand">
+                Simply Offbeat
+                <span>HOLIDAYS</span>
+            </a>
+
+            <button id="menu-toggle"
+                    class="menu-toggle"
+                    aria-label="Open navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="destinations.html">Destinations</a>
+                </li>
+
+                <li>
+                    <a href="experiences.html">Experiences</a>
+                </li>
+
+                <li>
+                    <a href="packages.html" class="active">
+                        Tour Packages
+                    </a>
+                </li>
+
+                <li>
+                    <a href="travel-tools.html">Travel Tools</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About Us</a>
+                </li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <button id="theme-toggle"
+                        class="theme-toggle"
+                        aria-label="Toggle dark mode">
+                    ☾
+                </button>
+
+                <a href="planner.html" class="btn btn-primary">
+                    Plan Your Trip
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             PACKAGES HERO
+        ========================== -->
+
+        <section class="page-hero packages-hero">
+
+            <div class="page-hero-content">
+
+                <p class="eyebrow">
+                    THOUGHTFULLY CURATED JOURNEYS
+                </p>
+
+                <h1>
+                    Extraordinary places.<br>
+                    <em>Exceptional journeys.</em>
+                </h1>
+
+                <p>
+                    From Himalayan escapes to African safaris,
+                    discover thoughtfully designed journeys
+                    that take you beyond the ordinary.
+                </p>
+
+                <a href="#package-collection"
+                   class="btn btn-light">
+                    Explore Tour Packages ↓
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PACKAGE HIGHLIGHTS
+        ========================== -->
+
+        <section class="highlights">
+
+            <div class="highlight">
+
+                <h3>12 Journeys</h3>
+
+                <p>Across India and the World</p>
+
+            </div>
+
+            <div class="highlight">
+
+                <h3>Customisable</h3>
+
+                <p>Designed Around Your Preferences</p>
+
+            </div>
+
+            <div class="highlight">
+
+                <h3>Beyond Ordinary</h3>
+
+                <p>Discover the Road Less Travelled</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             TOUR PACKAGE COLLECTION
+        ========================== -->
+
+        <section class="section container"
+                 id="package-collection">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    FIND YOUR NEXT ADVENTURE
+                </p>
+
+                <h2>Journeys worth taking.</h2>
+
+                <p>
+                    Find a holiday that suits your interests,
+                    travel plans and budget.
+                </p>
+
+            </div>
+
+
+            <!-- =========================
+                 PACKAGE FILTERS
+            ========================== -->
+
+            <div class="package-filter-panel">
+
+                <div class="filter-field">
+
+                    <label for="package-search">
+                        Search Packages
+                    </label>
+
+                    <input type="text"
+                           id="package-search"
+                           placeholder="Try Iceland, Kashmir, safari...">
+
+                </div>
+
+
+                <div class="filter-field">
+
+                    <label for="package-category">
+                        Destination Type
+                    </label>
+
+                    <select id="package-category">
+
+                        <option value="All">
+                            All Packages
+                        </option>
+
+                        <option value="Domestic">
+                            Domestic
+                        </option>
+
+                        <option value="International">
+                            International
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-field">
+
+                    <label for="package-budget">
+                        Maximum Budget
+                    </label>
+
+                    <select id="package-budget">
+
+                        <option value="All">
+                            Any Budget
+                        </option>
+
+                        <option value="10000">
+                            ₹10,000
+                        </option>
+
+                        <option value="25000">
+                            ₹25,000
+                        </option>
+
+                        <option value="50000">
+                            ₹50,000
+                        </option>
+
+                        <option value="100000">
+                            ₹1,00,000
+                        </option>
+
+                        <option value="150000">
+                            ₹1,50,000
+                        </option>
+
+                        <option value="200000">
+                            ₹2,00,000
+                        </option>
+
+                        <option value="250000">
+                            ₹2,50,000
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-field">
+
+                    <label for="package-duration">
+                        Trip Duration
+                    </label>
+
+                    <select id="package-duration">
+
+                        <option value="All">
+                            Any Duration
+                        </option>
+
+                        <option value="3">
+                            Up to 3 Days
+                        </option>
+
+                        <option value="5">
+                            Up to 5 Days
+                        </option>
+
+                        <option value="7">
+                            Up to 7 Days
+                        </option>
+
+                        <option value="10">
+                            Up to 10 Days
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-field">
+
+                    <label for="package-sort">
+                        Sort By
+                    </label>
+
+                    <select id="package-sort">
+
+                        <option value="featured">
+                            Featured
+                        </option>
+
+                        <option value="price-low">
+                            Price: Low to High
+                        </option>
+
+                        <option value="price-high">
+                            Price: High to Low
+                        </option>
+
+                        <option value="duration-short">
+                            Shortest Duration
+                        </option>
+
+                        <option value="duration-long">
+                            Longest Duration
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button id="reset-package-filters"
+                        class="btn btn-primary">
+
+                    Reset Filters
+
+                </button>
+
+            </div>
+
+
+            <!-- =========================
+                 PACKAGE RESULTS
+            ========================== -->
+
+            <div class="results-heading">
+
+                <p id="package-count">
+                    Showing 12 packages
+                </p>
+
+                <p class="results-note">
+                    Indicative prices in INR, per person
+                </p>
+
+            </div>
+
+
+            <!-- Package cards generated by JavaScript -->
+
+            <div class="package-grid"
+                 id="all-packages">
+
+            </div>
+
+
+            <!-- No matching packages -->
+
+            <div class="no-results"
+                 id="no-packages"
+                 hidden>
+
+                <h3>No matching journeys found.</h3>
+
+                <p>
+                    Try changing your filters or increasing
+                    your travel budget.
+                </p>
+
+                <p>
+                    Alternatively, create a customised trip
+                    based on your preferences.
+                </p>
+
+                <a href="planner.html"
+                   class="btn btn-primary">
+
+                    Create a Custom Trip →
+
+                </a>
+
+            </div>
+
+
+            <!-- Pricing Disclaimer -->
+
+            <p class="destination-disclaimer">
+
+                All prices are illustrative starting estimates
+                developed for this academic website redesign,
+                not official Simply Offbeat Holidays quotations.
+                Proposed prices assume twin-sharing accommodation
+                and exclude airfare, visa fees and personal expenses.
+                Itineraries, inclusions and final prices are subject
+                to confirmation by the travel agency.
+
+            </p>
+
+        </section>
+
+
+        <!-- =========================
+             PACKAGE INCLUSIONS
+        ========================== -->
+
+        <section class="section package-inclusions-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">
+                        TRAVEL WITH CLARITY
+                    </p>
+
+                    <h2>What's in your journey?</h2>
+
+                    <p>
+                        Understand the proposed package structure
+                        before planning your next holiday.
+                    </p>
+
+                </div>
+
+
+                <div class="package-inclusions-grid">
+
+
+                    <!-- Inclusions -->
+
+                    <div class="package-inclusion-card">
+
+                        <p class="eyebrow">
+                            PROPOSED INCLUSIONS
+                        </p>
+
+                        <h3>Part of your journey.</h3>
+
+                        <ul>
+
+                            <li>
+                                Twin-sharing accommodation
+                            </li>
+
+                            <li>
+                                Breakfast and selected meals
+                            </li>
+
+                            <li>
+                                Local transportation
+                            </li>
+
+                            <li>
+                                Selected sightseeing activities
+                            </li>
+
+                            <li>
+                                Itinerary planning
+                            </li>
+
+                            <li>
+                                Selected guided experiences
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- Exclusions -->
+
+                    <div class="package-inclusion-card">
+
+                        <p class="eyebrow">
+                            PROPOSED EXCLUSIONS
+                        </p>
+
+                        <h3>Plan for a little extra.</h3>
+
+                        <ul>
+
+                            <li>
+                                Domestic and international airfare
+                            </li>
+
+                            <li>
+                                Visa and passport expenses
+                            </li>
+
+                            <li>
+                                Travel insurance
+                            </li>
+
+                            <li>
+                                Meals not specified in the itinerary
+                            </li>
+
+                            <li>
+                                Optional activities and upgrades
+                            </li>
+
+                            <li>
+                                Personal expenses and shopping
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <p class="destination-disclaimer">
+
+                    These are proposed general inclusions and
+                    exclusions. Individual package arrangements
+                    must be confirmed before booking.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CUSTOMISED PACKAGES
+        ========================== -->
+
+        <section class="section">
+
+            <div class="container about-layout">
+
+                <img src="images/custom-travel.jpg"
+                     alt="A personalised journey through scenic landscapes"
+                     loading="lazy">
+
+                <div class="about-content">
+
+                    <p class="eyebrow">
+                        NOT QUITE WHAT YOU HAD IN MIND?
+                    </p>
+
+                    <h2>
+                        Your holiday doesn't have to
+                        fit into a package.
+                    </h2>
+
+                    <p>
+                        Every traveller has a different idea
+                        of the perfect holiday. Choose your own
+                        destinations, travel dates, accommodation
+                        and experiences.
+                    </p>
+
+                    <p>
+                        Whether you're planning a family holiday,
+                        a solo adventure, a romantic getaway or
+                        a trip with friends, create a journey
+                        that feels uniquely yours.
+                    </p>
+
+                    <a href="planner.html"
+                       class="btn btn-primary">
+
+                        Design My Own Journey →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             TRAVEL TOOLS CTA
+        ========================== -->
+
+        <section class="cta-section">
+
+            <p class="eyebrow">
+                PLAN SMARTER. TRAVEL BETTER.
+            </p>
+
+            <h2>
+                Wondering how much your trip will cost?
+            </h2>
+
+            <p>
+                Explore our travel budget calculator and
+                currency converter to start planning.
+            </p>
+
+            <a href="travel-tools.html"
+               class="btn btn-light">
+
+                Explore Travel Tools →
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+
+                <h3>Simply Offbeat Holidays</h3>
+
+                <p>
+                    For the curious, the adventurous and
+                    those who take the road less travelled.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4>Explore</h4>
+
+                <a href="destinations.html">
+                    Destinations
+                </a>
+
+                <a href="experiences.html">
+                    Experiences
+                </a>
+
+                <a href="packages.html">
+                    Tour Packages
+                </a>
+
+                <a href="travel-tools.html">
+                    Travel Tools
+                </a>
+
+                <a href="planner.html">
+                    Plan Your Trip
+                </a>
+
+            </div>
+
+            <div>
+
+                <h4>Connect</h4>
+
+                <a href="https://www.simplyoffbeat.com/"
+                   target="_blank"
+                   rel="noopener">
+
+                    Official Website
+
+                </a>
+
+                <a href="https://www.instagram.com/travelsimplyoffbeat/"
+                   target="_blank"
+                   rel="noopener">
+
+                    Instagram
+
+                </a>
+
+                <a href="https://in.linkedin.com/company/simply-offbeat"
+                   target="_blank"
+                   rel="noopener">
+
+                    LinkedIn
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                Unofficial academic website redesign |
+                IIM Bangalore DBE Website Development Project 2026
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,821 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Travel Tools | Simply Offbeat Holidays</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="brand">
+                Simply Offbeat
+                <span>HOLIDAYS</span>
+            </a>
+
+            <button id="menu-toggle"
+                    class="menu-toggle"
+                    aria-label="Open navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="destinations.html">Destinations</a>
+                </li>
+
+                <li>
+                    <a href="experiences.html">Experiences</a>
+                </li>
+
+                <li>
+                    <a href="packages.html">Tour Packages</a>
+                </li>
+
+                <li>
+                    <a href="travel-tools.html" class="active">
+                        Travel Tools
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">About Us</a>
+                </li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <button id="theme-toggle"
+                        class="theme-toggle"
+                        aria-label="Toggle dark mode">
+                    ☾
+                </button>
+
+                <a href="planner.html" class="btn btn-primary">
+                    Plan Your Trip
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- TRAVEL TOOLS HERO -->
+
+        <section class="page-hero tools-hero">
+
+            <div class="page-hero-content">
+
+                <p class="eyebrow">
+                    THE SMARTER WAY TO EXPLORE
+                </p>
+
+                <h1>
+                    Less uncertainty.<br>
+                    <em>More adventure.</em>
+                </h1>
+
+                <p>
+                    From understanding foreign currencies to
+                    estimating your holiday expenses, make
+                    planning your next adventure a little easier.
+                </p>
+
+                <a href="#currency" class="btn btn-light">
+                    Currency Converter
+                </a>
+
+                <a href="#budget" class="btn btn-light">
+                    Budget Calculator
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CURRENCY CONVERTER -->
+
+        <section class="section container" id="currency">
+
+            <div class="travel-tool-layout">
+
+                <div class="tool-introduction">
+
+                    <p class="eyebrow">
+                        01 / KNOW YOUR MONEY
+                    </p>
+
+                    <h2>
+                        Different countries.<br>
+                        Different currencies.
+                    </h2>
+
+                    <p>
+                        Understanding the local currency is
+                        an important part of travelling abroad.
+                        Estimate how much your money is worth
+                        before you begin your journey.
+                    </p>
+
+                    <p>
+                        Explore 21 currencies, including those
+                        used in some of our favourite offbeat
+                        destinations around the world.
+                    </p>
+
+                    <div class="tool-tip">
+
+                        <h3>A little travel tip.</h3>
+
+                        <p>
+                            Compare exchange rates and transaction
+                            charges before exchanging money.
+                            Banks, forex providers and international
+                            cards may offer different rates.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="travel-tool-card">
+
+                    <p class="eyebrow">
+                        CURRENCY CONVERTER
+                    </p>
+
+                    <h3>Convert your currency.</h3>
+
+                    <form id="currency-form">
+
+                        <div class="tool-field">
+
+                            <label for="currency-amount">
+                                Amount
+                            </label>
+
+                            <input type="number"
+                                   id="currency-amount"
+                                   value="10000"
+                                   min="0"
+                                   step="any"
+                                   required>
+
+                        </div>
+
+
+                        <div class="tool-field">
+
+                            <label for="currency-from">
+                                From
+                            </label>
+
+                            <select id="currency-from">
+                            </select>
+
+                        </div>
+
+
+                        <div class="currency-swap-row">
+
+                            <button type="button"
+                                    id="swap-currencies"
+                                    class="tool-secondary-button">
+
+                                ⇅ Swap Currencies
+
+                            </button>
+
+                        </div>
+
+
+                        <div class="tool-field">
+
+                            <label for="currency-to">
+                                To
+                            </label>
+
+                            <select id="currency-to">
+                            </select>
+
+                        </div>
+
+
+                        <button type="submit"
+                                class="btn btn-primary tool-full-button">
+
+                            Convert Currency →
+
+                        </button>
+
+                    </form>
+
+
+                    <div class="currency-result"
+                         id="currency-result"
+                         aria-live="polite">
+
+                        <p class="tool-result-label">
+                            ESTIMATED CONVERTED AMOUNT
+                        </p>
+
+                        <h3 id="converted-amount">
+                            EUR 100.00
+                        </h3>
+
+                        <p id="exchange-rate">
+                            1 INR ≈ 0.01 EUR
+                        </p>
+
+                    </div>
+
+
+                    <p class="tool-disclaimer">
+
+                        This converter uses fixed illustrative
+                        exchange rates for academic demonstration.
+                        Rates are not live and do not include
+                        transaction charges.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRAVEL BUDGET CALCULATOR -->
+
+        <section class="section budget-section" id="budget">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">
+                        02 / PLAN BEFORE YOU PACK
+                    </p>
+
+                    <h2>
+                        Adventures within your budget.
+                    </h2>
+
+                    <p>
+                        Estimate your holiday expenses and
+                        understand where your money will go.
+                    </p>
+
+                </div>
+
+
+                <div class="budget-layout">
+
+
+                    <!-- BUDGET INPUT FORM -->
+
+                    <div class="travel-tool-card">
+
+                        <p class="eyebrow">
+                            YOUR TRAVEL PLANS
+                        </p>
+
+                        <h3>Build your budget.</h3>
+
+                        <form id="budget-form">
+
+                            <div class="budget-fields">
+
+
+                                <div class="tool-field">
+
+                                    <label for="budget-travellers">
+                                        Number of Travellers
+                                    </label>
+
+                                    <input type="number"
+                                           id="budget-travellers"
+                                           min="1"
+                                           max="100"
+                                           value="2"
+                                           required>
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="budget-days">
+                                        Trip Duration (Days)
+                                    </label>
+
+                                    <input type="number"
+                                           id="budget-days"
+                                           min="1"
+                                           max="365"
+                                           value="7"
+                                           required>
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="budget-rooms">
+                                        Number of Hotel Rooms
+                                    </label>
+
+                                    <input type="number"
+                                           id="budget-rooms"
+                                           min="0"
+                                           max="100"
+                                           value="1"
+                                           required>
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="budget-hotel">
+                                        Hotel per Room/Night (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="budget-hotel"
+                                           min="0"
+                                           value="5000"
+                                           required>
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="budget-flights">
+                                        Return Flights per Person (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="budget-flights"
+                                           min="0"
+                                           value="15000"
+                                           required>
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="budget-food">
+                                        Food per Person/Day (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="budget-food"
+                                           min="0"
+                                           value="1500"
+                                           required>
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="budget-transport">
+                                        Group Transport/Day (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="budget-transport"
+                                           min="0"
+                                           value="2000"
+                                           required>
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="budget-activities">
+                                        Activities per Person/Trip (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="budget-activities"
+                                           min="0"
+                                           value="5000"
+                                           required>
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="budget-other">
+                                        Other Group Expenses (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="budget-other"
+                                           min="0"
+                                           value="5000"
+                                           required>
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="budget-buffer">
+                                        Emergency Buffer
+                                    </label>
+
+                                    <select id="budget-buffer">
+
+                                        <option value="0">
+                                            0% — No Buffer
+                                        </option>
+
+                                        <option value="5">
+                                            5%
+                                        </option>
+
+                                        <option value="10" selected>
+                                            10% — Suggested
+                                        </option>
+
+                                        <option value="15">
+                                            15%
+                                        </option>
+
+                                        <option value="20">
+                                            20%
+                                        </option>
+
+                                        <option value="25">
+                                            25%
+                                        </option>
+
+                                        <option value="30">
+                                            30%
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+
+                            <p class="tool-disclaimer">
+
+                                Hotel nights are calculated as
+                                trip duration minus one.
+                                Enter zero for expenses that
+                                do not apply to your trip.
+
+                            </p>
+
+
+                            <div class="budget-form-actions">
+
+                                <button type="submit"
+                                        class="btn btn-primary">
+
+                                    Calculate Budget →
+
+                                </button>
+
+                                <button type="reset"
+                                        class="tool-secondary-button">
+
+                                    Reset
+
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+
+                    <!-- BUDGET RESULTS -->
+
+                    <div class="budget-result-card"
+                         aria-live="polite">
+
+                        <p class="eyebrow">
+                            YOUR ESTIMATED EXPENSES
+                        </p>
+
+                        <h3>Your journey, in numbers.</h3>
+
+                        <p id="budget-trip-summary">
+                            2 travellers · 7 days · 6 nights
+                        </p>
+
+
+                        <div class="budget-total">
+
+                            <p>ESTIMATED TOTAL TRIP COST</p>
+
+                            <h4 id="budget-total">
+                                ₹1,21,000
+                            </h4>
+
+                            <p>Including emergency buffer</p>
+
+                        </div>
+
+
+                        <div class="budget-summary-grid">
+
+                            <div>
+
+                                <p>PER PERSON</p>
+
+                                <h4 id="budget-per-person">
+                                    ₹60,500
+                                </h4>
+
+                            </div>
+
+                            <div>
+
+                                <p>GROUP COST PER DAY</p>
+
+                                <h4 id="budget-per-day">
+                                    ₹17,286
+                                </h4>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="budget-breakdown">
+
+                            <h4>Expense Breakdown</h4>
+
+                            <div id="budget-chart"
+                                 class="budget-chart">
+                            </div>
+
+                            <div id="budget-breakdown-list">
+                            </div>
+
+                        </div>
+
+                        <p id="budget-insight"
+                           class="budget-insight">
+                        </p>
+                        <a href="planner.html"
+                             id="budget-plan-link"
+                             class="btn btn-light tool-full-button">
+
+                            Plan My Journey →
+                        </a>
+                        <p class="budget-result-note">
+
+                            This is a planning estimate based
+                            on your inputs, not a booking quotation.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TRAVEL PLANNING TIPS -->
+
+        <section class="section container">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    A LITTLE PREPARATION GOES A LONG WAY
+                </p>
+
+                <h2>Travel smarter.</h2>
+
+                <p>
+                    A few things to remember before
+                    your next adventure.
+                </p>
+
+            </div>
+
+
+            <div class="travel-tips-grid">
+
+                <article class="travel-tip-card">
+
+                    <span class="travel-tip-icon">✈</span>
+
+                    <h3>Book thoughtfully.</h3>
+
+                    <p>
+                        Compare travel dates, flight prices
+                        and accommodation options before
+                        confirming your bookings.
+                    </p>
+
+                </article>
+
+
+                <article class="travel-tip-card">
+
+                    <span class="travel-tip-icon">₹</span>
+
+                    <h3>Keep a little extra.</h3>
+
+                    <p>
+                        Set aside an emergency fund for
+                        unexpected expenses, changes in
+                        plans and currency fluctuations.
+                    </p>
+
+                </article>
+
+
+                <article class="travel-tip-card">
+
+                    <span class="travel-tip-icon">▤</span>
+
+                    <h3>Check your documents.</h3>
+
+                    <p>
+                        Confirm passport validity, visa
+                        requirements, travel permits and
+                        entry conditions before departure.
+                    </p>
+
+                </article>
+
+
+                <article class="travel-tip-card">
+
+                    <span class="travel-tip-icon">♧</span>
+
+                    <h3>Travel responsibly.</h3>
+
+                    <p>
+                        Respect local communities, support
+                        local businesses and minimise your
+                        environmental impact.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL CALL TO ACTION -->
+
+        <section class="cta-section">
+
+            <p class="eyebrow">
+                THE WORLD IS WAITING
+            </p>
+
+            <h2>
+                You've planned the numbers.
+                Now plan the adventure.
+            </h2>
+
+            <p>
+                Discover curated holidays or design
+                a journey around your own preferences.
+            </p>
+
+            <a href="packages.html" class="btn btn-light">
+                Explore Tour Packages →
+            </a>
+
+            <a href="planner.html" class="btn btn-light">
+                Plan Your Trip →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+
+                <h3>Simply Offbeat Holidays</h3>
+
+                <p>
+                    For the curious, the adventurous and
+                    those who take the road less travelled.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h4>Explore</h4>
+
+                <a href="destinations.html">Destinations</a>
+
+                <a href="experiences.html">Experiences</a>
+
+                <a href="packages.html">Tour Packages</a>
+
+                <a href="travel-tools.html">Travel Tools</a>
+
+                <a href="planner.html">Plan Your Trip</a>
+
+            </div>
+
+
+            <div>
+
+                <h4>Connect</h4>
+
+                <a href="https://www.simplyoffbeat.com/"
+                   target="_blank"
+                   rel="noopener">
+                    Official Website
+                </a>
+
+                <a href="https://www.instagram.com/travelsimplyoffbeat/"
+                   target="_blank"
+                   rel="noopener">
+                    Instagram
+                </a>
+
+                <a href="https://in.linkedin.com/company/simply-offbeat"
+                   target="_blank"
+                   rel="noopener">
+                    LinkedIn
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                Unofficial academic website redesign |
+                IIM Bangalore DBE Website Development Project 2026
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

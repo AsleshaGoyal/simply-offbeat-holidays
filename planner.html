@@ -1,0 +1,1068 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Plan Your Trip | Simply Offbeat Holidays</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="brand">
+                Simply Offbeat
+                <span>HOLIDAYS</span>
+            </a>
+
+            <button id="menu-toggle"
+                    class="menu-toggle"
+                    aria-label="Open navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="destinations.html">Destinations</a></li>
+
+                <li><a href="experiences.html">Experiences</a></li>
+
+                <li><a href="packages.html">Tour Packages</a></li>
+
+                <li><a href="travel-tools.html">Travel Tools</a></li>
+
+                <li><a href="about.html">About Us</a></li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <button id="theme-toggle"
+                        class="theme-toggle"
+                        aria-label="Toggle dark mode">
+                    ☾
+                </button>
+
+                <a href="planner.html" class="btn btn-primary">
+                    Plan Your Trip
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- PLANNER HERO -->
+
+        <section class="page-hero planner-hero">
+
+            <div class="page-hero-content">
+
+                <p class="eyebrow">
+                    EVERY JOURNEY BEGINS WITH AN IDEA
+                </p>
+
+                <h1>
+                    Your journey.<br>
+                    <em>Your way.</em>
+                </h1>
+
+                <p>
+                    Tell us a little about yourself, your travel
+                    dreams and the experiences you seek.
+                    Create a journey that feels uniquely yours.
+                </p>
+
+                <a href="#trip-planner" class="btn btn-light">
+                    Start Planning ↓
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRIP PLANNER -->
+
+        <section class="section container" id="trip-planner">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    FROM IMAGINATION TO ITINERARY
+                </p>
+
+                <h2>Let's create your next adventure.</h2>
+
+                <p>
+                    Complete a few simple steps to build
+                    your personalised travel enquiry.
+                </p>
+
+            </div>
+
+
+            <div class="planner-layout">
+
+                <!-- MAIN PLANNER FORM -->
+
+                <div class="planner-card">
+
+                    <!-- PROGRESS INDICATOR -->
+
+                    <div class="planner-progress">
+
+                        <div class="planner-progress-step current">
+
+                            <span>1</span>
+                            <p>Destination</p>
+
+                        </div>
+
+                        <div class="planner-progress-step">
+
+                            <span>2</span>
+                            <p>Preferences</p>
+
+                        </div>
+
+                        <div class="planner-progress-step">
+
+                            <span>3</span>
+                            <p>Budget</p>
+
+                        </div>
+
+                        <div class="planner-progress-step">
+
+                            <span>4</span>
+                            <p>Details</p>
+
+                        </div>
+
+                        <div class="planner-progress-step">
+
+                            <span>5</span>
+                            <p>Summary</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="planner-progress-track">
+
+                        <div id="planner-progress-fill"></div>
+
+                    </div>
+
+
+                    <p id="planner-step-count">
+                        Step 1 of 5
+                    </p>
+
+
+                    <form id="trip-planner-form" novalidate>
+
+                        <!-- STEP 1: DESTINATION -->
+
+                        <div class="planner-step">
+
+                            <p class="eyebrow">
+                                01 / THE DESTINATION
+                            </p>
+
+                            <h3>Where are you dreaming of?</h3>
+
+                            <p class="planner-step-description">
+                                Every great journey starts somewhere.
+                            </p>
+
+
+                            <div class="tool-field">
+
+                                <label for="planner-trip-type">
+                                    What are you planning?
+                                </label>
+
+                                <select id="planner-trip-type" required>
+
+                                    <option value="Customised holiday">
+                                        A customised holiday
+                                    </option>
+
+                                    <option value="Curated package">
+                                        A curated tour package
+                                    </option>
+
+                                    <option value="Still exploring">
+                                        I'm still exploring my options
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="tool-field"
+                                 id="planner-package-field"
+                                 hidden>
+
+                                <label for="planner-package">
+                                    Choose a Tour Package
+                                </label>
+
+                                <select id="planner-package">
+
+                                    <option value="">
+                                        Select a package
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="tool-field">
+
+                                <label for="planner-destination">
+                                    Dream Destination
+                                </label>
+
+                                <input type="text"
+                                       id="planner-destination"
+                                       placeholder="e.g. Iceland, Japan, Kashmir">
+
+                                <small>
+                                    Enter any destination or leave blank
+                                    if you haven't decided yet.
+                                </small>
+
+                            </div>
+
+
+                            <div class="tool-field">
+
+                                <label for="planner-departure">
+                                    Departure City *
+                                </label>
+
+                                <input type="text"
+                                       id="planner-departure"
+                                       placeholder="e.g. Mumbai"
+                                       required>
+
+                            </div>
+
+
+                            <div class="planner-help">
+
+                                Not sure where to go?
+
+                                <a href="index.html#surprise">
+                                    Surprise me with a destination →
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- STEP 2: TRAVEL PREFERENCES -->
+
+                        <div class="planner-step" hidden>
+
+                            <p class="eyebrow">
+                                02 / YOUR TRAVEL STYLE
+                            </p>
+
+                            <h3>What does your ideal holiday look like?</h3>
+
+                            <p class="planner-step-description">
+                                Help us understand how you like to travel.
+                            </p>
+
+
+                            <div class="planner-fields">
+
+                                <div class="tool-field">
+
+                                    <label for="planner-start-date">
+                                        Departure Date
+                                    </label>
+
+                                    <input type="date"
+                                           id="planner-start-date">
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="planner-end-date">
+                                        Return Date
+                                    </label>
+
+                                    <input type="date"
+                                           id="planner-end-date">
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="planner-adults">
+                                        Adults *
+                                    </label>
+
+                                    <input type="number"
+                                           id="planner-adults"
+                                           min="1"
+                                           max="100"
+                                           value="2"
+                                           required>
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="planner-children">
+                                        Children
+                                    </label>
+
+                                    <input type="number"
+                                           id="planner-children"
+                                           min="0"
+                                           max="100"
+                                           value="0"
+                                           required>
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="planner-group">
+                                        Travelling With
+                                    </label>
+
+                                    <select id="planner-group">
+
+                                        <option>Solo</option>
+
+                                        <option selected>Partner</option>
+
+                                        <option>Family</option>
+
+                                        <option>Friends</option>
+
+                                        <option>Group</option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="tool-field">
+
+                                    <label for="planner-accommodation">
+                                        Accommodation
+                                    </label>
+
+                                    <select id="planner-accommodation">
+
+                                        <option>Budget-friendly</option>
+
+                                        <option selected>
+                                            Comfortable / Standard
+                                        </option>
+
+                                        <option>Premium</option>
+
+                                        <option>Luxury</option>
+
+                                        <option>Boutique / Unique stays</option>
+
+                                        <option>Open to suggestions</option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+
+                            <fieldset class="planner-interest-field">
+
+                                <legend>
+                                    What experiences interest you?
+                                </legend>
+
+                                <p>Select as many as you like.</p>
+
+
+                                <div class="planner-interests">
+
+                                    <label class="planner-choice">
+
+                                        <input type="checkbox"
+                                               name="planner-interest"
+                                               value="Adventure">
+
+                                        Adventure
+
+                                    </label>
+
+
+                                    <label class="planner-choice">
+
+                                        <input type="checkbox"
+                                               name="planner-interest"
+                                               value="Wildlife">
+
+                                        Wildlife
+
+                                    </label>
+
+
+                                    <label class="planner-choice">
+
+                                        <input type="checkbox"
+                                               name="planner-interest"
+                                               value="Culture">
+
+                                        Culture & Heritage
+
+                                    </label>
+
+
+                                    <label class="planner-choice">
+
+                                        <input type="checkbox"
+                                               name="planner-interest"
+                                               value="Nature">
+
+                                        Nature & Landscapes
+
+                                    </label>
+
+
+                                    <label class="planner-choice">
+
+                                        <input type="checkbox"
+                                               name="planner-interest"
+                                               value="Beaches">
+
+                                        Beaches & Islands
+
+                                    </label>
+
+
+                                    <label class="planner-choice">
+
+                                        <input type="checkbox"
+                                               name="planner-interest"
+                                               value="Luxury">
+
+                                        Luxury & Wellness
+
+                                    </label>
+
+
+                                    <label class="planner-choice">
+
+                                        <input type="checkbox"
+                                               name="planner-interest"
+                                               value="Road Trips">
+
+                                        Road Trips
+
+                                    </label>
+
+
+                                    <label class="planner-choice">
+
+                                        <input type="checkbox"
+                                               name="planner-interest"
+                                               value="Winter">
+
+                                        Winter Experiences
+
+                                    </label>
+
+
+                                    <label class="planner-choice">
+
+                                        <input type="checkbox"
+                                               name="planner-interest"
+                                               value="Food">
+
+                                        Food & Local Experiences
+
+                                    </label>
+
+
+                                    <label class="planner-choice">
+
+                                        <input type="checkbox"
+                                               name="planner-interest"
+                                               value="Photography">
+
+                                        Photography
+
+                                    </label>
+
+                                </div>
+
+                            </fieldset>
+
+                        </div>
+
+
+                        <!-- STEP 3: BUDGET -->
+
+                        <div class="planner-step" hidden>
+
+                            <p class="eyebrow">
+                                03 / YOUR TRAVEL BUDGET
+                            </p>
+
+                            <h3>Make your dream trip a reality.</h3>
+
+                            <p class="planner-step-description">
+                                Set a comfortable budget for your journey.
+                            </p>
+
+
+                            <div class="tool-field">
+
+                                <label for="planner-budget">
+                                    Estimated Budget per Person (₹)
+                                </label>
+
+                                <input type="number"
+                                       id="planner-budget"
+                                       min="0"
+                                       placeholder="e.g. 50000">
+
+                                <small>
+                                    Leave blank if you would prefer
+                                    suggestions based on your destination.
+                                </small>
+
+                            </div>
+
+
+                            <div class="tool-field">
+
+                                <label for="planner-budget-flexibility">
+                                    Budget Flexibility
+                                </label>
+
+                                <select id="planner-budget-flexibility">
+
+                                    <option>Strict budget</option>
+
+                                    <option selected>Somewhat flexible</option>
+
+                                    <option>Flexible for unique experiences</option>
+
+                                    <option>Open to recommendations</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="tool-field">
+
+                                <label for="planner-flights">
+                                    Should flights be included?
+                                </label>
+
+                                <select id="planner-flights">
+
+                                    <option>Yes, include flights</option>
+
+                                    <option>No, land package only</option>
+
+                                    <option selected>Not decided yet</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="planner-budget-preview">
+
+                                <p>ESTIMATED GROUP BUDGET</p>
+
+                                <h4 id="planner-group-budget">
+                                    Not specified
+                                </h4>
+
+                                <small>
+                                    Based on your per-person budget
+                                    and number of travellers.
+                                </small>
+
+                            </div>
+
+
+                            <div class="planner-help">
+
+                                Need help estimating your expenses?
+
+                                <a href="travel-tools.html#budget">
+                                    Explore our budget calculator →
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- STEP 4: PERSONAL DETAILS -->
+
+                        <div class="planner-step" hidden>
+
+                            <p class="eyebrow">
+                                04 / THE FINAL DETAILS
+                            </p>
+
+                            <h3>Tell us a little about yourself.</h3>
+
+                            <p class="planner-step-description">
+                                Add the details you would like to include
+                                in your travel enquiry.
+                            </p>
+
+
+                            <div class="tool-field">
+
+                                <label for="planner-name">
+                                    Full Name *
+                                </label>
+
+                                <input type="text"
+                                       id="planner-name"
+                                       placeholder="Your name"
+                                       required>
+
+                            </div>
+
+
+                            <div class="tool-field">
+
+                                <label for="planner-email">
+                                    Email Address *
+                                </label>
+
+                                <input type="email"
+                                       id="planner-email"
+                                       placeholder="you@example.com"
+                                       required>
+
+                            </div>
+
+
+                            <div class="tool-field">
+
+                                <label for="planner-phone">
+                                    Phone Number (Optional)
+                                </label>
+
+                                <input type="tel"
+                                       id="planner-phone"
+                                       placeholder="Include country code">
+
+                            </div>
+
+
+                            <div class="tool-field">
+
+                                <label for="planner-requests">
+                                    Special Requests
+                                </label>
+
+                                <textarea id="planner-requests"
+                                          rows="5"
+                                          placeholder="Dietary preferences, accessibility needs, special occasions or anything else..."></textarea>
+
+                            </div>
+
+
+                            <div class="planner-privacy-note">
+
+                                <strong>Your information stays with you.</strong>
+
+                                <p>
+                                    This academic prototype generates a
+                                    travel enquiry on your device.
+                                    It does not send or store your
+                                    personal information on a server.
+                                </p>
+
+                            </div>
+
+
+                            <label class="planner-consent">
+
+                                <input type="checkbox"
+                                       id="planner-consent"
+                                       required>
+
+                                I understand that this is a demonstration
+                                and not an actual booking or submitted enquiry.
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- STEP 5: TRIP SUMMARY -->
+
+                        <div class="planner-step" hidden>
+
+                            <p class="eyebrow">
+                                05 / YOUR PERSONALISED JOURNEY
+                            </p>
+
+                            <h3>Your adventure starts here.</h3>
+
+                            <p class="planner-step-description">
+                                Review your travel preferences below.
+                                You can go back and make changes at any time.
+                            </p>
+
+
+                            <div id="planner-summary"
+                                 class="planner-summary">
+
+                            </div>
+
+
+                            <div class="planner-success-note">
+
+                                <h4>Your enquiry draft is ready!</h4>
+
+                                <p>
+                                    No enquiry has been sent.
+                                    Copy your summary and contact the
+                                    travel agency directly if you wish
+                                    to discuss your plans.
+                                </p>
+
+                            </div>
+
+
+                            <div class="planner-summary-actions">
+
+                                <button type="button"
+                                        id="planner-copy"
+                                        class="btn btn-primary">
+
+                                    Copy Trip Summary
+
+                                </button>
+
+                                <button type="button"
+                                        id="planner-print"
+                                        class="tool-secondary-button">
+
+                                    Print Summary
+
+                                </button>
+
+                                <a href="https://www.simplyoffbeat.com/"
+                                   target="_blank"
+                                   rel="noopener"
+                                   class="tool-secondary-button">
+
+                                    Visit Official Website
+
+                                </a>
+
+                            </div>
+
+
+                            <p id="planner-copy-status"
+                               aria-live="polite">
+                            </p>
+
+                        </div>
+
+
+                        <!-- FORM NAVIGATION -->
+
+                        <div class="planner-navigation">
+
+                            <button type="button"
+                                    id="planner-back"
+                                    class="tool-secondary-button"
+                                    hidden>
+
+                                ← Back
+
+                            </button>
+
+                            <button type="button"
+                                    id="planner-next"
+                                    class="btn btn-primary">
+
+                                Continue →
+
+                            </button>
+
+                            <button type="button"
+                                    id="planner-restart"
+                                    class="tool-secondary-button"
+                                    hidden>
+
+                                Start a New Plan
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+
+                <!-- PLANNER SIDEBAR -->
+
+                <aside class="planner-sidebar">
+
+                    <img src="images/planner-sidebar.jpg"
+                         alt="A traveller overlooking a mountain landscape">
+
+                    <div class="planner-sidebar-content">
+
+                        <p class="eyebrow">
+                            THE SIMPLY OFFBEAT WAY
+                        </p>
+
+                        <h3>No two journeys should be alike.</h3>
+
+                        <p>
+                            Travel is personal. Your journey should
+                            reflect your interests, your pace and
+                            your own sense of adventure.
+                        </p>
+
+                        <ul>
+
+                            <li>Personalised travel preferences</li>
+
+                            <li>Flexible destination choices</li>
+
+                            <li>Thoughtfully curated experiences</li>
+
+                            <li>Budget-conscious planning</li>
+
+                            <li>No booking commitment</li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <div class="planner-sidebar-links">
+
+                        <h4>Need some inspiration?</h4>
+
+                        <a href="destinations.html">
+                            Explore Destinations →
+                        </a>
+
+                        <a href="experiences.html#travel-quiz">
+                            Discover Your Travel Personality →
+                        </a>
+
+                        <a href="packages.html">
+                            Browse Tour Packages →
+                        </a>
+
+                        <a href="travel-tools.html">
+                            Explore Travel Tools →
+                        </a>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+
+        <section class="section planner-process-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">
+                        SIMPLE, PERSONAL, THOUGHTFUL
+                    </p>
+
+                    <h2>From a dream to a journey.</h2>
+
+                </div>
+
+
+                <div class="planner-process-grid">
+
+                    <article class="planner-process-card">
+
+                        <span>01</span>
+
+                        <h3>Share your vision.</h3>
+
+                        <p>
+                            Choose your destination, interests,
+                            travel dates and preferred budget.
+                        </p>
+
+                    </article>
+
+
+                    <article class="planner-process-card">
+
+                        <span>02</span>
+
+                        <h3>Review your plan.</h3>
+
+                        <p>
+                            Generate a personalised enquiry summary
+                            with all your travel preferences.
+                        </p>
+
+                    </article>
+
+
+                    <article class="planner-process-card">
+
+                        <span>03</span>
+
+                        <h3>Take the next step.</h3>
+
+                        <p>
+                            Share your enquiry directly with the
+                            travel agency for a customised quotation.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+
+                <h3>Simply Offbeat Holidays</h3>
+
+                <p>
+                    For the curious, the adventurous and
+                    those who take the road less travelled.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4>Explore</h4>
+
+                <a href="destinations.html">Destinations</a>
+
+                <a href="experiences.html">Experiences</a>
+
+                <a href="packages.html">Tour Packages</a>
+
+                <a href="travel-tools.html">Travel Tools</a>
+
+                <a href="planner.html">Plan Your Trip</a>
+
+            </div>
+
+            <div>
+
+                <h4>Connect</h4>
+
+                <a href="https://www.simplyoffbeat.com/"
+                   target="_blank"
+                   rel="noopener">
+                    Official Website
+                </a>
+
+                <a href="https://www.instagram.com/travelsimplyoffbeat/"
+                   target="_blank"
+                   rel="noopener">
+                    Instagram
+                </a>
+
+                <a href="https://in.linkedin.com/company/simply-offbeat"
+                   target="_blank"
+                   rel="noopener">
+                    LinkedIn
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                Unofficial academic website redesign |
+                IIM Bangalore DBE Website Development Project 2026
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

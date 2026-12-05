@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Travel Experiences | Simply Offbeat Holidays</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION BAR
+    ========================== -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="brand">
+                Simply Offbeat
+                <span>HOLIDAYS</span>
+            </a>
+
+            <button id="menu-toggle"
+                    class="menu-toggle"
+                    aria-label="Open navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="destinations.html">Destinations</a>
+                </li>
+
+                <li>
+                    <a href="experiences.html" class="active">
+                        Experiences
+                    </a>
+                </li>
+
+                <li>
+                    <a href="packages.html">Tour Packages</a>
+                </li>
+
+                <li>
+                    <a href="travel-tools.html">Travel Tools</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About Us</a>
+                </li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <button id="theme-toggle"
+                        class="theme-toggle"
+                        aria-label="Toggle dark mode">
+                    ☾
+                </button>
+
+                <a href="planner.html" class="btn btn-primary">
+                    Plan Your Trip
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             EXPERIENCES HERO
+        ========================== -->
+
+        <section class="page-hero experiences-hero">
+
+            <div class="page-hero-content">
+
+                <p class="eyebrow">
+                    TRAVEL YOUR OWN WAY
+                </p>
+
+                <h1>
+                    More than places.<br>
+                    <em>Moments that stay.</em>
+                </h1>
+
+                <p>
+                    Every traveller is different. Discover experiences
+                    that match your curiosity, your passions and your
+                    own idea of an extraordinary holiday.
+                </p>
+
+                <a href="#experience-collection"
+                   class="btn btn-light">
+                    Explore Experiences ↓
+                </a>
+
+                <a href="#travel-quiz"
+                   class="btn btn-light">
+                    Find Your Travel Style ✦
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             EXPERIENCE COLLECTION
+        ========================== -->
+
+        <section class="section container"
+                 id="experience-collection">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    EIGHT WAYS TO EXPLORE
+                </p>
+
+                <h2>What makes you wander?</h2>
+
+                <p>
+                    From thrilling adventures to peaceful escapes,
+                    find the experiences that speak to you.
+                </p>
+
+            </div>
+
+
+            <div class="travel-experience-grid">
+
+
+                <!-- Wildlife and Safaris -->
+
+                <article class="travel-experience-card"
+                         id="wildlife">
+
+                    <img src="images/wildlife.jpg"
+                         alt="Elephants in the African wilderness"
+                         loading="lazy">
+
+                    <div class="travel-experience-content">
+
+                        <span class="experience-number">01</span>
+
+                        <h3>Wildlife & Safaris</h3>
+
+                        <p>
+                            Witness wildlife in its natural habitat,
+                            explore remote national parks and
+                            experience the beauty of the wilderness.
+                        </p>
+
+                        <div class="experience-places">
+                            <span>Botswana</span>
+                            <span>Kenya</span>
+                            <span>Ranthambore</span>
+                        </div>
+
+                        <a href="planner.html?interest=Wildlife">
+                            Plan a Wildlife Escape →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Adventure and Trekking -->
+
+                <article class="travel-experience-card"
+                         id="adventure">
+
+                    <img src="images/adventure.jpg"
+                         alt="Travellers trekking through mountains"
+                         loading="lazy">
+
+                    <div class="travel-experience-content">
+
+                        <span class="experience-number">02</span>
+
+                        <h3>Adventure & Trekking</h3>
+
+                        <p>
+                            Step outside your comfort zone with
+                            mountain trails, dramatic landscapes
+                            and unforgettable outdoor adventures.
+                        </p>
+
+                        <div class="experience-places">
+                            <span>Mongolia</span>
+                            <span>Peru</span>
+                            <span>New Zealand</span>
+                        </div>
+
+                        <a href="planner.html?interest=Adventure">
+                            Plan an Adventure →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Culture and Heritage -->
+
+                <article class="travel-experience-card"
+                         id="culture">
+
+                    <img src="images/culture.jpg"
+                         alt="Traditional architecture and cultural heritage"
+                         loading="lazy">
+
+                    <div class="travel-experience-content">
+
+                        <span class="experience-number">03</span>
+
+                        <h3>Culture & Heritage</h3>
+
+                        <p>
+                            Discover ancient traditions, historic
+                            architecture, local communities and
+                            stories that bring destinations to life.
+                        </p>
+
+                        <div class="experience-places">
+                            <span>Japan</span>
+                            <span>Georgia</span>
+                            <span>Bhutan</span>
+                        </div>
+
+                        <a href="planner.html?interest=Culture">
+                            Explore Cultural Journeys →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Luxury and Wellness -->
+
+                <article class="travel-experience-card"
+                         id="luxury">
+
+                    <img src="images/luxury.jpg"
+                         alt="Peaceful luxury resort"
+                         loading="lazy">
+
+                    <div class="travel-experience-content">
+
+                        <span class="experience-number">04</span>
+
+                        <h3>Luxury & Wellness</h3>
+
+                        <p>
+                            Slow down with beautiful stays,
+                            peaceful surroundings and thoughtfully
+                            planned experiences centred around you.
+                        </p>
+
+                        <div class="experience-places">
+                            <span>Switzerland</span>
+                            <span>Bali</span>
+                            <span>French Polynesia</span>
+                        </div>
+
+                        <a href="planner.html?interest=Luxury">
+                            Plan a Luxury Escape →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Beaches and Islands -->
+
+                <article class="travel-experience-card"
+                         id="beaches">
+
+                    <img src="images/beaches.jpg"
+                         alt="Tropical beach and turquoise ocean"
+                         loading="lazy">
+
+                    <div class="travel-experience-content">
+
+                        <span class="experience-number">05</span>
+
+                        <h3>Beaches & Islands</h3>
+
+                        <p>
+                            Discover hidden beaches, crystal-clear
+                            waters, tropical islands and extraordinary
+                            underwater experiences.
+                        </p>
+
+                        <div class="experience-places">
+                            <span>Andaman Islands</span>
+                            <span>Fiji</span>
+                            <span>Seychelles</span>
+                        </div>
+
+                        <a href="planner.html?interest=Beaches">
+                            Find Your Island Escape →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Road Trips -->
+
+                <article class="travel-experience-card"
+                         id="road-trips">
+
+                    <img src="images/road-trips.jpg"
+                         alt="Scenic road through mountains"
+                         loading="lazy">
+
+                    <div class="travel-experience-content">
+
+                        <span class="experience-number">06</span>
+
+                        <h3>Scenic Road Trips</h3>
+
+                        <p>
+                            Take the road less travelled through
+                            mountain passes, coastal highways
+                            and remote countryside villages.
+                        </p>
+
+                        <div class="experience-places">
+                            <span>Iceland</span>
+                            <span>Namibia</span>
+                            <span>Spiti Valley</span>
+                        </div>
+
+                        <a href="planner.html?interest=Road%20Trips">
+                            Take the Scenic Route →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Winter and Northern Lights -->
+
+                <article class="travel-experience-card"
+                         id="winter">
+
+                    <img src="images/winter.jpg"
+                         alt="Northern lights above a snowy landscape"
+                         loading="lazy">
+
+                    <div class="travel-experience-content">
+
+                        <span class="experience-number">07</span>
+
+                        <h3>Winter & Northern Lights</h3>
+
+                        <p>
+                            Chase the aurora, explore snowy
+                            landscapes and discover the magic
+                            of extraordinary winter destinations.
+                        </p>
+
+                        <div class="experience-places">
+                            <span>Norway</span>
+                            <span>Finland</span>
+                            <span>Iceland</span>
+                        </div>
+
+                        <a href="planner.html?interest=Winter">
+                            Discover Winter Magic →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Food and Local Experiences -->
+
+                <article class="travel-experience-card"
+                         id="food">
+
+                    <img src="images/food.jpg"
+                         alt="Traditional local cuisine"
+                         loading="lazy">
+
+                    <div class="travel-experience-content">
+
+                        <span class="experience-number">08</span>
+
+                        <h3>Food & Local Experiences</h3>
+
+                        <p>
+                            Explore local markets, regional
+                            cuisines, traditional cooking and
+                            authentic everyday experiences.
+                        </p>
+
+                        <div class="experience-places">
+                            <span>Italy</span>
+                            <span>Vietnam</span>
+                            <span>Morocco</span>
+                        </div>
+
+                        <a href="planner.html?interest=Food">
+                            Discover Local Flavours →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p class="destination-disclaimer">
+                Experiences and destinations are presented for
+                travel inspiration. Availability and arrangements
+                are subject to confirmation by the travel agency.
+            </p>
+
+        </section>
+
+
+        <!-- =========================
+             TRAVEL PERSONALITY QUIZ
+        ========================== -->
+
+        <section class="travel-quiz-section"
+                 id="travel-quiz">
+
+            <div class="travel-quiz-container">
+
+                <div class="travel-quiz-intro">
+
+                    <p class="eyebrow">
+                        A LITTLE SELF-DISCOVERY
+                    </p>
+
+                    <h2>What kind of traveller are you?</h2>
+
+                    <p>
+                        Are you an adventure seeker, a culture
+                        enthusiast or someone who simply wants
+                        to escape the everyday?
+                    </p>
+
+                    <p>
+                        Answer five simple questions and discover
+                        your travel personality, along with
+                        destinations that might be perfect for you.
+                    </p>
+
+                    <div class="quiz-information">
+
+                        <div>
+                            <h3>05</h3>
+                            <p>Questions</p>
+                        </div>
+
+                        <div>
+                            <h3>08</h3>
+                            <p>Travel Personalities</p>
+                        </div>
+
+                        <div>
+                            <h3>1 Min</h3>
+                            <p>To Discover</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Interactive Quiz Card -->
+
+                <div class="travel-quiz-card">
+
+                    <div id="quiz-start">
+
+                        <div class="quiz-symbol">✦</div>
+
+                        <p class="quiz-small-label">
+                            FIND YOUR ESCAPE
+                        </p>
+
+                        <h3>Your next adventure starts here.</h3>
+
+                        <p>
+                            There are no right or wrong answers.
+                            Just choose what feels most like you.
+                        </p>
+
+                        <button id="start-quiz"
+                                class="quiz-primary-button">
+                            Discover My Travel Style →
+                        </button>
+
+                    </div>
+
+
+                    <!-- Questions generated using JavaScript -->
+
+                    <div id="quiz-questions" hidden>
+
+                        <div class="quiz-progress-heading">
+
+                            <span id="quiz-question-count">
+                                Question 1 of 5
+                            </span>
+
+                            <span id="quiz-percentage">
+                                20%
+                            </span>
+
+                        </div>
+
+                        <div class="quiz-progress-track">
+
+                            <div id="quiz-progress-fill">
+                            </div>
+
+                        </div>
+
+                        <h3 id="quiz-question-text">
+                        </h3>
+
+                        <div id="quiz-options">
+                        </div>
+
+                        <div class="quiz-navigation">
+
+                            <button id="quiz-back"
+                                    class="quiz-secondary-button">
+                                ← Back
+                            </button>
+
+                            <button id="quiz-next"
+                                    class="quiz-primary-button"
+                                    disabled>
+                                Next →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Personalised Quiz Result -->
+
+                    <div id="quiz-result"
+                         aria-live="polite"
+                         hidden>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CUSTOMISED EXPERIENCES
+        ========================== -->
+
+        <section class="section about-section">
+
+            <div class="container about-layout">
+
+                <img src="images/custom-experience.jpg"
+                     alt="Travellers enjoying a personalised journey"
+                     loading="lazy">
+
+                <div class="about-content">
+
+                    <p class="eyebrow">
+                        YOUR JOURNEY. YOUR RULES.
+                    </p>
+
+                    <h2>
+                        Why choose just one?
+                    </h2>
+
+                    <p>
+                        A little adventure, a little luxury,
+                        some local culture and a few days by
+                        the ocean. Your perfect holiday can
+                        be a combination of everything you love.
+                    </p>
+
+                    <p>
+                        With customised travel planning, you
+                        can choose your destinations, preferred
+                        experiences, travel dates and budget.
+                    </p>
+
+                    <p>
+                        Because the best journeys are the ones
+                        that feel uniquely yours.
+                    </p>
+
+                    <a href="planner.html"
+                       class="btn btn-primary">
+                        Create My Own Experience →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FINAL CALL TO ACTION
+        ========================== -->
+
+        <section class="cta-section">
+
+            <p class="eyebrow">
+                COLLECT MOMENTS, NOT JUST MILES
+            </p>
+
+            <h2>Make your next journey extraordinary.</h2>
+
+            <p>
+                Explore destinations around the world and
+                discover where your curiosity takes you.
+            </p>
+
+            <a href="destinations.html"
+               class="btn btn-light">
+                Explore Destinations →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+
+                <h3>Simply Offbeat Holidays</h3>
+
+                <p>
+                    For the curious, the adventurous and
+                    those who take the road less travelled.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4>Explore</h4>
+
+                <a href="destinations.html">Destinations</a>
+
+                <a href="experiences.html">Experiences</a>
+
+                <a href="packages.html">Tour Packages</a>
+
+                <a href="travel-tools.html">Travel Tools</a>
+
+                <a href="planner.html">Plan Your Trip</a>
+
+            </div>
+
+            <div>
+
+                <h4>Connect</h4>
+
+                <a href="https://www.simplyoffbeat.com/"
+                   target="_blank"
+                   rel="noopener">
+                    Official Website
+                </a>
+
+                <a href="https://www.instagram.com/travelsimplyoffbeat/"
+                   target="_blank"
+                   rel="noopener">
+                    Instagram
+                </a>
+
+                <a href="https://in.linkedin.com/company/simply-offbeat"
+                   target="_blank"
+                   rel="noopener">
+                    LinkedIn
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                Unofficial academic website redesign |
+                IIM Bangalore DBE Website Development Project 2026
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
